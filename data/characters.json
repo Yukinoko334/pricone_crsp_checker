@@ -2838,5 +2838,13 @@
     "sort": 1,
     "icon": "images/daring_tact.png",
     "specialSp": false
+  },
+  {
+    "id": "0356",
+    "name": "クルル(クリスマス)",
+    "element": "風",
+    "sort": 1,
+    "icon": "images/kururu_c.png",
+    "specialSp": false
   }
 ]
