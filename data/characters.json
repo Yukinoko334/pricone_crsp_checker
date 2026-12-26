@@ -1597,7 +1597,7 @@
     "element": "光",
     "sort": 1,
     "icon": "images/hiyori_n.png",
-    "specialSp": false
+    "specialSp": true
   },
   {
     "id": "0201",
@@ -2165,7 +2165,7 @@
     "element": "光",
     "sort": 1,
     "icon": "images/yui_n.png",
-    "specialSp": false
+    "specialSp": true
   },
   {
     "id": "0272",
@@ -2573,7 +2573,7 @@
     "element": "水",
     "sort": 1,
     "icon": "images/rei_n.png",
-    "specialSp": false
+    "specialSp": true
   },
   {
     "id": "0323",
@@ -2845,6 +2845,22 @@
     "element": "風",
     "sort": 1,
     "icon": "images/kururu_c.png",
+    "specialSp": false
+  },
+  {
+    "id": "0357",
+    "name": "イロハ(クリスマス)",
+    "element": "風",
+    "sort": 1,
+    "icon": "images/iroha_c.png",
+    "specialSp": false
+  },
+  {
+    "id": "0358",
+    "name": "ミミ(クリスマス)",
+    "element": "光",
+    "sort": 1,
+    "icon": "images/mimi_c.png",
     "specialSp": false
   }
 ]
